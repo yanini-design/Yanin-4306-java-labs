@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"insorn.yanin.lab4","l":"GuessingGamesWithHistory"},{"p":"insorn.yanin.lab4","l":"GuessingGamesWithMethods"},{"p":"insorn.yanin.lab4","l":"MatrixExplorer"},{"p":"insorn.yanin.lab4","l":"NumberGuessingMethodGame"},{"p":"insorn.yanin.lab4","l":"SectionScores"}];updateSearchResults();
