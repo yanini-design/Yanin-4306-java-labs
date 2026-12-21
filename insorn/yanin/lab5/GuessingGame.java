@@ -3,8 +3,8 @@ package insorn.yanin.lab5;
 import java.util.Scanner;
 
 /**
- * One number guessing game with its own range, maximum number of tries, and
- * answer.
+ * GuessingGame is a number guessing game with its own range, maximum number of
+ * tries, and answer.
  *
  * @author Yanin Insorn
  * @version 1.0
